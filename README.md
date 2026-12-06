@@ -79,9 +79,9 @@ To judge whether fusion will pay off before training anything, run `scripts/synt
 | Table III, Fig. 4 (main results) | `fixed_combinations.py`, `evaluate_fusion.py`, `train_gate.py`, `evaluate_lpips.py`, `paired_bootstrap.py` (fixed, evaluate, gate, stats) |
 | Fig. 2 (depth zones) | `noise_robustness.py`, clean condition (noise) |
 | Table IV (ablations) | `train_fusion.py --fusion-mode` / expert subsets (fusion) |
-| Table V (member sets) | `train_fusion.py` with the `homog5`, `homog9`, `combined9` lists (members, fusion, evaluate) |
-| Fig. 6 (diversity) | `diversity.py` (stats); `fuse.py diversity` |
-| Fig. 7 (noise) | `export_predictions.py --snr-db`, `noise_robustness.py` (noise) |
+| Table V, Fig. 5 (member sets) | `train_fusion.py` with the `homog5`, `homog9`, `combined9` lists (members, fusion, evaluate) |
+| Fig. 7 (diversity) | `diversity.py` (stats); `fuse.py diversity` |
+| Fig. 8 (noise) | `export_predictions.py --snr-db`, `noise_robustness.py` (noise) |
 | Table VI | `scripts/field/fuse.py` (`run_field.sh`) |
 | Outside-range analysis | `hull_analysis.py` (stats); `fuse.py hull` |
 
